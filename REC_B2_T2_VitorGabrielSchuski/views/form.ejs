@@ -1,0 +1,26 @@
+<% include('layout') %>
+
+<section>
+  <form action="/add" method="post" class="form-card">
+    <label>Nome do produto
+      <input type="text" name="nome" required />
+    </label>
+
+    <label>Valor (use ponto para decimal)
+      <input type="number" step="0.01" name="valor" required />
+    </label>
+
+    <label>Quantidade
+      <input type="number" name="quantidade" required />
+    </label>
+
+    <label>Data da aquisição
+      <input type="date" name="data_aquisicao" required />
+    </label>
+
+    <div class="actions">
+      <button type="submit" class="button">Adicionar Produto</button>
+      <a class="button ghost" href="/">Voltar</a>
+    </div>
+  </form>
+</section>

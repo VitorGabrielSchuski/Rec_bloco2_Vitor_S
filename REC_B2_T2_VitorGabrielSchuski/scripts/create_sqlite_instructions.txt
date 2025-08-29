@@ -1,0 +1,8 @@
+Instruções para criar o SQLite local (opcional):
+- A pasta 'data' já será criada pela aplicação se não existir e o arquivo sqlite.db será criado automaticamente.
+- Se quiser criar manualmente, use o sqlite3:
+  mkdir -p data
+  sqlite3 data/sqlite.db
+  -- dentro do sqlite3:
+  CREATE TABLE produtos (id INTEGER PRIMARY KEY AUTOINCREMENT, nome TEXT, valor REAL, quantidade INTEGER, data_aquisicao TEXT);
+  .exit

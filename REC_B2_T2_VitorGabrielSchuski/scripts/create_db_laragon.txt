@@ -1,0 +1,19 @@
+-- Script SQL para criar o banco MySQL no Laragon (cole no terminal mysql ou no Adminer/phpMyAdmin)
+-- Ajuste usuário/senha conforme seu ambiente Laragon.
+
+-- 1) Acesse o MySQL (no Laragon abra Terminal > MySQL)
+-- 2) Rode os comandos abaixo:
+
+CREATE DATABASE IF NOT EXISTS cadastro_produtos_vitor CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE cadastro_produtos_vitor;
+
+CREATE TABLE IF NOT EXISTS produtos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(255) NOT NULL,
+  valor DECIMAL(10,2) NOT NULL,
+  quantidade INT NOT NULL,
+  data_aquisicao DATE,
+  criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Fim do script
